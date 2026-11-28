@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bikash Gosain | Python Developer</title>
+
+    <meta name="description"
+          content="Bikash Gosain's personal portfolio showcasing web development skills, projects and experience.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        dark: '#0f172a',
+                        card: '#1e293b'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #818cf8, #22d3ee);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: all 0.7s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="fixed top-0 w-full z-50 bg-slate-900/90 backdrop-blur-lg border-b border-slate-800">
+
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+        <a href="#home" class="text-2xl font-bold gradient-text">
+            Bikash.
+        </a>
+
+        <div class="hidden md:flex gap-8 text-gray-300">
+
+            <a href="#home" class="hover:text-indigo-400">Home</a>
+            <a href="#about" class="hover:text-indigo-400">About</a>
+            <a href="#skills" class="hover:text-indigo-400">Skills</a>
+            <a href="#projects" class="hover:text-indigo-400">Projects</a>
+            <a href="#contact" class="hover:text-indigo-400">Contact</a>
+
+        </div>
+
+        <a href="#contact"
+           class="hidden md:block bg-indigo-600 px-5 py-2 rounded-lg hover:bg-indigo-700">
+            Hire Me
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="menuBtn" class="md:hidden text-2xl" aria-label="Open menu">
+            ☰
+        </button>
+
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div id="mobileMenu" class="hidden md:hidden bg-slate-900 px-6 pb-5">
+
+        <a href="#home" class="block py-2">Home</a>
+        <a href="#about" class="block py-2">About</a>
+        <a href="#skills" class="block py-2">Skills</a>
+        <a href="#projects" class="block py-2">Projects</a>
+        <a href="#contact" class="block py-2">Contact</a>
+
+    </div>
+
+</header>
+
+
+<!-- HERO SECTION -->
+<section id="home"
+    class="min-h-screen flex items-center px-6 pt-24">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+        <div>
+
+            <p id="greeting" class="text-indigo-400 text-lg mb-4">
+                Hello, Welcome to my Portfolio!
+            </p>
+
+            <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+
+                I'm <span class="gradient-text">Bikash Gosain</span>
+
+            </h1>
+
+            <h2 class="text-2xl md:text-3xl mt-5 text-gray-300">
+
+                Python Developer & Web Developer
+
+            </h2>
+
+            <p class="text-gray-400 mt-6 leading-7 max-w-lg">
+
+                I am a BSc CSIT student passionate about software development,
+                web technologies, and building practical solutions.
+                I enjoy learning new technologies and turning ideas into
+                functional applications.
+
+            </p>
+
+            <div class="flex flex-wrap gap-4 mt-8">
+
+                <a href="#projects"
+                   class="bg-indigo-600 px-6 py-3 rounded-lg hover:bg-indigo-700 transition">
+
+                    View My Work
+
+                </a>
+
+                <a href="#contact"
+                   class="border border-indigo-500 px-6 py-3 rounded-lg hover:bg-indigo-600 transition">
+
+                    Contact Me
+
+                </a>
+
+            </div>
+
+            <div class="flex gap-6 mt-8 text-gray-400">
+
+                <a href="https://www.linkedin.com/in/bikash-gosain/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="hover:text-indigo-400">
+
+                    LinkedIn
+
+                </a>
+
+                <a href="https://github.com/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="hover:text-indigo-400">
+
+                    GitHub
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Profile Illustration -->
+        <div class="flex justify-center">
+
+            <div class="w-72 h-72 md:w-96 md:h-96 rounded-full
+                        bg-gradient-to-br from-indigo-500 to-cyan-400
+                        flex items-center justify-center shadow-2xl shadow-indigo-500/20">
+
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-full
+                            bg-slate-900 flex items-center justify-center">
+
+                    <span class="text-8xl md:text-9xl font-bold gradient-text">
+                        BG
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="py-24 px-6 bg-slate-800/40">
+
+    <div class="max-w-6xl mx-auto reveal">
+
+        <h2 class="text-4xl font-bold text-center mb-12">
+            About <span class="gradient-text">Me</span>
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+            <div>
+
+                <h3 class="text-2xl font-semibold mb-5">
+                    Passionate About Technology
+                </h3>
+
+                <p class="text-gray-400 leading-8">
+
+                    I am a Computer Science student pursuing BSc CSIT.
+                    I have experience working with Python, Django,
+                    web development, and software-related projects.
+
+                    I am continuously improving my technical skills
+                    through practical projects, internships, and
+                    self-learning.
+
+                    My goal is to become a skilled software developer
+                    and contribute to real-world technology projects.
+
+                </p>
+
+            </div>
+
+            <div class="grid grid-cols-2 gap-5">
+
+                <div class="bg-slate-800 p-6 rounded-xl text-center">
+                    <h3 class="text-3xl font-bold text-indigo-400">CSIT</h3>
+                    <p class="text-gray-400 mt-2">Academic Background</p>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-xl text-center">
+                    <h3 class="text-3xl font-bold text-indigo-400">Python</h3>
+                    <p class="text-gray-400 mt-2">Development</p>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-xl text-center">
+                    <h3 class="text-3xl font-bold text-indigo-400">Django</h3>
+                    <p class="text-gray-400 mt-2">Backend Development</p>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-xl text-center">
+                    <h3 class="text-3xl font-bold text-indigo-400">Web</h3>
+                    <p class="text-gray-400 mt-2">Development</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="py-24 px-6">
+
+    <div class="max-w-6xl mx-auto reveal">
+
+        <h2 class="text-4xl font-bold text-center mb-14">
+            My <span class="gradient-text">Skills</span>
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+
+            <div class="bg-slate-800 p-8 rounded-xl text-center hover:-translate-y-2 transition">
+                <h3 class="text-xl font-semibold text-indigo-400">Python</h3>
+                <p class="text-gray-400 mt-2">Programming Language</p>
+            </div>
+
+            <div class="bg-slate-800 p-8 rounded-xl text-center hover:-translate-y-2 transition">
+                <h3 class="text-xl font-semibold text-indigo-400">Django</h3>
+                <p class="text-gray-400 mt-2">Backend Framework</p>
+            </div>
+
+            <div class="bg-slate-800 p-8 rounded-xl text-center hover:-translate-y-2 transition">
+                <h3 class="text-xl font-semibold text-indigo-400">HTML5</h3>
+                <p class="text-gray-400 mt-2">Web Structure</p>
+            </div>
+
+            <div class="bg-slate-800 p-8 rounded-xl text-center hover:-translate-y-2 transition">
+                <h3 class="text-xl font-semibold text-indigo-400">CSS3</h3>
+                <p class="text-gray-400 mt-2">Web Styling</p>
+            </div>
+
+            <div class="bg-slate-800 p-8 rounded-xl text-center hover:-translate-y-2 transition">
+                <h3 class="text-xl font-semibold text-indigo-400">JavaScript</h3>
+                <p class="text-gray-400 mt-2">Frontend Development</p>
+            </div>
+
+            <div class="bg-slate-800 p-8 rounded-xl text-center hover:-translate-y-2 transition">
+                <h3 class="text-xl font-semibold text-indigo-400">PostgreSQL</h3>
+                <p class="text-gray-400 mt-2">Database Management</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="py-24 px-6 bg-slate-800/40">
+
+    <div class="max-w-6xl mx-auto reveal">
+
+        <h2 class="text-4xl font-bold text-center mb-14">
+            My <span class="gradient-text">Projects</span>
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <!-- Project 1 -->
+            <div class="bg-slate-800 rounded-xl overflow-hidden
+                        hover:-translate-y-2 transition">
+
+                <div class="h-40 bg-gradient-to-br from-indigo-500 to-purple-600
+                            flex items-center justify-center text-5xl">
+                    🌐
+                </div>
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold mb-3">
+                        HostingKa
+                    </h3>
+
+                    <p class="text-gray-400 mb-5">
+                        A web platform for comparing and reviewing
+                        web hosting providers and their services.
+                    </p>
+
+                    <span class="text-indigo-400 text-sm">
+                        Python | Django | PostgreSQL
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 2 -->
+            <div class="bg-slate-800 rounded-xl overflow-hidden
+                        hover:-translate-y-2 transition">
+
+                <div class="h-40 bg-gradient-to-br from-cyan-500 to-blue-600
+                            flex items-center justify-center text-5xl">
+                    💻
+                </div>
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold mb-3">
+                        Personal Portfolio
+                    </h3>
+
+                    <p class="text-gray-400 mb-5">
+                        A responsive personal portfolio website
+                        showcasing my skills, projects, and experience.
+                    </p>
+
+                    <span class="text-indigo-400 text-sm">
+                        HTML5 | Tailwind CSS | JavaScript
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 3 -->
+            <div class="bg-slate-800 rounded-xl overflow-hidden
+                        hover:-translate-y-2 transition">
+
+                <div class="h-40 bg-gradient-to-br from-pink-500 to-orange-500
+                            flex items-center justify-center text-5xl">
+                    ⚙️
+                </div>
+
+                <div class="p-6">
+
+                    <h3 class="text-xl font-bold mb-3">
+                        Django Web Application
+                    </h3>
+
+                    <p class="text-gray-400 mb-5">
+                        A web application demonstrating backend
+                        development, database operations, and
+                        user authentication.
+                    </p>
+
+                    <span class="text-indigo-400 text-sm">
+                        Python | Django | Database
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="py-24 px-6">
+
+    <div class="max-w-3xl mx-auto reveal">
+
+        <h2 class="text-4xl font-bold text-center mb-5">
+            Get In <span class="gradient-text">Touch</span>
+        </h2>
+
+        <p class="text-gray-400 text-center mb-12">
+            Have a project or job opportunity?
+            Feel free to contact me.
+        </p>
+
+        <form id="contactForm"
+              class="bg-slate-800 p-8 rounded-xl space-y-6">
+
+            <div>
+
+                <label for="name" class="block mb-2">Your Name</label>
+
+                <input type="text" id="name"
+                       placeholder="Enter your name"
+                       class="w-full p-3 rounded-lg bg-slate-900 border border-slate-700 outline-none focus:border-indigo-500">
+
+            </div>
+
+            <div>
+
+                <label for="email" class="block mb-2">Your Email</label>
+
+                <input type="email" id="email"
+                       placeholder="Enter your email"
+                       class="w-full p-3 rounded-lg bg-slate-900 border border-slate-700 outline-none focus:border-indigo-500">
+
+            </div>
+
+            <div>
+
+                <label for="message" class="block mb-2">Message</label>
+
+                <textarea id="message" rows="5"
+                          placeholder="Write your message..."
+                          class="w-full p-3 rounded-lg bg-slate-900 border border-slate-700 outline-none focus:border-indigo-500"></textarea>
+
+            </div>
+
+            <p id="formMessage" class="text-sm"></p>
+
+            <button type="submit"
+                    class="w-full bg-indigo-600 py-3 rounded-lg hover:bg-indigo-700 transition">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="bg-slate-900 border-t border-slate-800 py-8 px-6">
+
+    <div class="max-w-6xl mx-auto text-center">
+
+        <h2 class="text-2xl font-bold gradient-text">
+            Bikash Gosain
+        </h2>
+
+        <p class="text-gray-400 mt-3">
+            Python Developer | Web Developer
+        </p>
+
+        <p class="text-gray-500 mt-5 text-sm">
+            © <span id="year"></span> Bikash Gosain.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+// Dynamic Greeting
+const greeting = document.getElementById("greeting");
+
+const hour = new Date().getHours();
+
+if (hour < 12) {
+    greeting.textContent = "Good Morning! Welcome to my Portfolio.";
+} else if (hour < 18) {
+    greeting.textContent = "Good Afternoon! Welcome to my Portfolio.";
+} else {
+    greeting.textContent = "Good Evening! Welcome to my Portfolio.";
+}
+
+
+// Mobile Navigation
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuBtn.addEventListener("click", () => {
+
+    mobileMenu.classList.toggle("hidden");
+
+    menuBtn.textContent =
+        mobileMenu.classList.contains("hidden") ? "☰" : "✕";
+
+});
+
+
+// Close Mobile Menu After Clicking
+document.querySelectorAll("#mobileMenu a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        mobileMenu.classList.add("hidden");
+        menuBtn.textContent = "☰";
+
+    });
+
+});
+
+
+// Contact Form Validation
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    const formMessage = document.getElementById("formMessage");
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!name || !email || !message) {
+
+        formMessage.textContent = "Please fill in all fields.";
+        formMessage.className = "text-red-400 text-sm";
+
+        return;
+
+    }
+
+    if (!emailPattern.test(email)) {
+
+        formMessage.textContent = "Please enter a valid email address.";
+        formMessage.className = "text-red-400 text-sm";
+
+        return;
+
+    }
+
+    formMessage.textContent =
+        "Your form has been validated successfully!";
+
+    formMessage.className = "text-green-400 text-sm";
+
+    contactForm.reset();
+
+});
+
+
+// Scroll Reveal Animation
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("active");
+
+        }
+
+    });
+
+}, {
+    threshold: 0.1
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+    observer.observe(element);
+
+});
+
+
+// Dynamic Copyright Year
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
