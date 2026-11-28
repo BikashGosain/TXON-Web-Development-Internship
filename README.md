@@ -19,7 +19,7 @@ A responsive personal portfolio showcasing personal information, technical skill
 
 - Technologies: HTML5, Tailwind CSS, JavaScript
 - Source Code: `TXON_01_Personal_Portfolio/`
-- Live Demo: [View Portfolio](#)
+- Live Demo: [View Portfolio]
 
 ### Task 02: Interactive Quiz Application
 A dynamic multiple-choice quiz featuring sequential questions, instant feedback, progress tracking, and automatic score calculation.
