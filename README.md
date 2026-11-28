@@ -19,28 +19,29 @@ A responsive personal portfolio showcasing personal information, technical skill
 
 - Technologies: HTML5, Tailwind CSS, JavaScript
 - Source Code: `TXON_01_Personal_Portfolio/`
-- Live Demo: [View Portfolio]
+- Live Demo: [View Portfolio](https://bikashgosain.github.io/TXON-Web-Development-Internship/TXON_01_Personal_Portfolio/)
 
 ### Task 02: Interactive Quiz Application
 A dynamic multiple-choice quiz featuring sequential questions, instant feedback, progress tracking, and automatic score calculation.
 
 - Technologies: HTML5, Tailwind CSS, JavaScript
 - Source Code: `TXON_02_Interactive_Quiz/`
-- Live Demo: [View Quiz](#)
+- Live Demo: [View Quiz](https://bikashgosain.github.io/TXON-Web-Development-Internship/TXON_02_Interactive_Quiz/)
 
 ### Task 03: Dynamic To-Do List Application
 A task management application supporting CRUD operations, task filtering, completion tracking, and LocalStorage persistence.
 
 - Technologies: HTML5, Tailwind CSS, JavaScript, LocalStorage
 - Source Code: `TXON_03_Todo_List_CRUD/`
-- Live Demo: [View To-Do List](#)
+- Live Demo: [View To-Do List](https://bikashgosain.github.io/TXON-Web-Development-Internship/TXON_03_Todo_List_CRUD/)
 
 ### Task 04: Real-Time Weather Application
 A weather application that fetches current weather information for different cities using the Open-Meteo API.
 
 - Technologies: HTML5, Tailwind CSS, JavaScript, Fetch API
 - Source Code: `TXON_04_Weather_Application/`
-- Live Demo: [View Weather App](#)
+- Live Demo: [View Weather App](https://bikashgosain.github.io/TXON-Web-Development-Internship/TXON_04_Weather_Application/)
+
 
 ## Internship Program
 
